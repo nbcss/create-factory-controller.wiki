@@ -2,7 +2,7 @@ Create: Factory Controller introduces a new block "Factory Controller". It allow
 
 == Table of Contents
 
-* xref:Dashboard.adoc[]
+* link:Dashboard[]
 * Components
 ** Factory Gauge
 ** Logical Tube
