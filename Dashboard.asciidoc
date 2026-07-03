@@ -5,16 +5,18 @@ image::https://github.com/user-attachments/assets/568977d3-1472-4916-aae5-ba2d2c
 
 &#x2776; Title bar::
   Shows the name of this factory controller. Name can be edited by clicking on it.
-&#x2777; Network selector::
+&#x2777; Help button::
+  Opens this help page.
+&#x2778; Network selector::
   All networks tuned to by components placed in this controller are listed here. Scroll to select a network to highlight its components, or tune the currently held gauge. <<_network_selector,More Info>>
-&#x2778; Capacity indicator::
+&#x2779; Capacity indicator::
   Shows the maximum number of components that may be placed in this factory controller, as well as how much of this capacity has been taken up. +
   The capacity may be modified by the "Controller Capacity" server setting.
-&#x2779; Zoom indicator::
+&#x277A; Zoom indicator::
   Shows the current zoom level.
-&#x277A; Settings button::
-  Click to show the settings screen.
-&#x277B; Player inventory::
+&#x277B; Settings button::
+  Opens the settings screen.
+&#x277C; Player inventory::
   Shows the player inventory. Items may be grabbed from here to be placed on the virtual board. Only the 9 hotbar slots are shown by default, click the "+" button to expand the other 27 slots.
 
 .Basic interactions
@@ -34,5 +36,23 @@ s| Open component
 | Left/right click
 
 s| Remove component
-| Shift + click
+| Shift + Click
+|===
+
+.Selecting multiple components
+[cols="2*"]
+|===
+s| Rectangle select
+| Ctrl + Drag with left mouse button
+
+s| Add to selection
+.2+| Ctrl + Click component
+
+s| Remove from selection
+
+s| Move selected
+| Drag on a selected component
+
+s| Remove selected
+| Shift + Click on a selected component
 |===
