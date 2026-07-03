@@ -1,6 +1,6 @@
 The dashboard UI shows up when you interact with a factory controller block. This displays a virtual 2D board to place factory gauges (and other components) on.
 
-image::https://github.com/user-attachments/assets/568977d3-1472-4916-aae5-ba2d2c0e82b5[width=428,height=439]
+image::https://github.com/user-attachments/assets/a371e715-1d7d-4183-9bcf-dad40a6f5d08[width=430,height=438]
 
 .Basic interactions
 [cols="2*"]
