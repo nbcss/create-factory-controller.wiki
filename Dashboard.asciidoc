@@ -30,7 +30,7 @@ s| Zoom in/out
 | Mouse scroll wheel
 
 s| Place component
-| Click empty space while holding a placeable item
+| Hold a placeable item + Click empty space
 
 s| Open component
 | Left/right click
@@ -38,6 +38,8 @@ s| Open component
 s| Remove component
 | Shift + Click
 |===
+
+== Advanced Interactions
 
 .Selecting multiple components
 [cols="2*"]
@@ -55,4 +57,20 @@ s| Move selected
 
 s| Remove selected
 | Shift + Click on a selected component
+|===
+
+.Shortcuts
+[cols="2*"]
+|===
+s| Tune item to network
+| Hold item + Shift + Scroll
+
+s| Toggle gauge labels
+| Alt
+
+s| Change connection shape
+| R on component or wire
+
+s| Change component mode
+| F on component
 |===
