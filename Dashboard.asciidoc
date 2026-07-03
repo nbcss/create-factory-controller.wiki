@@ -1,0 +1,23 @@
+The dashboard UI shows up when you interact with a factory controller block. This displays a virtual 2D plane to place factory gauges (and other components) on.
+
+image::https://github.com/user-attachments/assets/568977d3-1472-4916-aae5-ba2d2c0e82b5[]
+
+.Basic interactions
+[cols="2*"]
+|===
+.2+s| Pan view
+| Drag with left mouse button
+| W, A, S, D
+
+s| Zoom in/out
+| Mouse scroll wheel
+
+s| Place component
+| Click empty space while holding a placeable item
+
+s| Open component
+| Left/right click
+
+s| Remove component
+| Shift + click
+|===
