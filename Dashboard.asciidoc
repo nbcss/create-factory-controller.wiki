@@ -3,22 +3,6 @@ The dashboard UI shows up when you interact with a factory controller block. Thi
 [width=428,height=439]
 image::https://github.com/user-attachments/assets/568977d3-1472-4916-aae5-ba2d2c0e82b5[]
 
-&#x2776; Title bar::
-  Shows the name of this factory controller. Name can be edited by clicking on it.
-&#x2777; Help button::
-  Opens this help page.
-&#x2778; Network selector::
-  All networks tuned to by components placed in this controller are listed here. Scroll to select a network to highlight its components, or tune the currently held gauge. <<_network_selector,More Info>>
-&#x2779; Capacity indicator::
-  Shows the maximum number of components that may be placed in this factory controller, as well as how much of this capacity has been taken up. +
-  The capacity may be modified by the "Controller Capacity" server setting.
-&#x277A; Zoom indicator::
-  Shows the current zoom level.
-&#x277B; Settings button::
-  Opens the settings screen.
-&#x277C; Player inventory::
-  Shows the player inventory. Items may be grabbed from here to be placed on the virtual board. Only the 9 hotbar slots are shown by default, click the "+" button to expand the other 27 slots.
-
 .Basic interactions
 [cols="2*"]
 |===
@@ -38,6 +22,26 @@ s| Open component
 s| Remove component
 | Shift + Click
 |===
+
+== UI Overview
+
+&#x2776; Title bar::
+  Shows the name of this factory controller. Name can be edited by clicking on it.
+&#x2777; Help button::
+  Opens this help page.
+&#x2778; Network selector::
+  All networks tuned to by components placed in this controller are listed here. Scroll to select a network to highlight its components, or tune the currently held gauge. <<_network_selector,More Info>>
+&#x2779; Capacity indicator::
+  Shows the maximum number of components that may be placed in this factory controller, as well as how much of this capacity has been taken up. +
+  The capacity may be modified by the "Controller Capacity" server setting.
+&#x277A; Zoom indicator::
+  Shows the current zoom level.
+&#x277B; Settings button::
+  Opens the settings screen.
+&#x277C; Player inventory::
+  Shows the player inventory. Items may be grabbed from here to be placed on the virtual board. Only the 9 hotbar slots are shown by default, click the "+" button to expand the other 27 slots.
+
+== Network Selector
 
 == Advanced Interactions
 
