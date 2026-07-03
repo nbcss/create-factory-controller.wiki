@@ -1,1 +1,1 @@
-Welcome to the create-factory-controller wiki!
+Create: Factory Controller introduces a new block "Factory Controller". It allows you to easily manage your Factory Gauges in a GUI. Instead of having wall of Factory Gauges in the game world, the Controller block can keep the gauges in a virtual board.
