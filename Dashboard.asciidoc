@@ -1,7 +1,6 @@
 The dashboard UI shows up when you interact with a factory controller block. This displays a virtual 2D board to place factory gauges (and other components) on.
 
-[width=428,height=439]
-image::https://github.com/user-attachments/assets/568977d3-1472-4916-aae5-ba2d2c0e82b5[]
+image::https://github.com/user-attachments/assets/568977d3-1472-4916-aae5-ba2d2c0e82b5[width=428,height=439]
 
 .Basic interactions
 [cols="2*"]
@@ -42,6 +41,16 @@ s| Remove component
   Shows the player inventory. Items may be grabbed from here to be placed on the virtual board. Only the 9 hotbar slots are shown by default, click the "+" button to expand the other 27 slots.
 
 == Network Selector
+
+image::https://github.com/user-attachments/assets/e8db29ba-ee38-4ad3-8a34-011d5c7486b2[width=60,height=60]
+
+Factory gauges need to be tuned to a network before being placed in the controller. The first gauge need to be tuned the usual way (e.g. interacting with a stock link with a gauge in hand). Once a tuned gauge is placed in the controller, its network appears in the network selector.
+
+image::https://github.com/user-attachments/assets/3cbd5016-9d82-436b-ab59-b073026547c5[width=385,height=174]
+
+With an empty cursor, scrolling with mouse wheel selects one of the tuned networks, highlighting all components tuned to that network with a blue outline. The number of components tuned to the network also appears on the network selector icon.
+
+While holding a factory gauge item, scrolling on the network selector changes the network this item is tuned to, allowing you to quickly tune a new gauge to an existing network. Holding shift and scrolling accomplishes the same.
 
 == Advanced Interactions
 
