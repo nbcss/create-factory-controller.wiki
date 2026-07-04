@@ -1,4 +1,4 @@
-The dashboard UI shows up when you interact with a factory controller block. This displays a virtual 2D board to place factory gauges (and other components) on.
+The dashboard UI shows up when you interact with a factory controller block. This displays a virtual 2D board to place link:Factory-Gauge[factory gauges] (and link:Components[other components]) on.
 
 image::https://github.com/user-attachments/assets/a371e715-1d7d-4183-9bcf-dad40a6f5d08[width=430,height=438]
 
@@ -13,7 +13,7 @@ s| Zoom in/out
 | Mouse scroll wheel
 
 s| Place component
-| Hold a placeable item + Click empty space
+| Hold a link:Components[placeable item] + Click empty space
 
 s| Open component
 | Left/right click
