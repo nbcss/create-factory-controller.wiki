@@ -3,6 +3,7 @@ Create: Factory Controller introduces a new block "Factory Controller". It allow
 == Table of Contents
 
 * link:Dashboard[]
-* Components
-** Factory Gauge
-** Logical Tube
+* link:Components[]
+** link:Factory-Gauge[Factory Gauge]
+** link:Electron-Tube[Electron Tube]
+** link:Redstone-Link[Redstone Link]
