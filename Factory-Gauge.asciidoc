@@ -1,0 +1,11 @@
+Factory gauges are used for automating logistic requests and production, for their conventional usage and foundational concepts of higher logistics, see the in-game ponder. When placed in a factory controller, they operate in recipe mode.
+
+== Basic Usage
+
+== Crafting Mode
+
+== Fluid Transport
+
+== Promise Limits
+
+== Redstone
