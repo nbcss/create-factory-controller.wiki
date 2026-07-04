@@ -23,6 +23,9 @@ s| Remove component
 | Shift + Click
 |===
 
+[TIP]
+Most of the controls can be changed in _Options--Controls--Key Binds_.
+
 == UI Overview
 
 &#x2776; Title bar::
@@ -55,7 +58,7 @@ image::https://github.com/user-attachments/assets/20d59fae-0f8b-4bce-9373-08ef63
 
 To place a component, grab a corresponding item from the inventory, and click on an empty spot on the board. The link:Components[] page lists all items that may be placed. Notably, factory gauges need to link:#network-selector[tuned to a network] before placing. Placed items will be stored inside the factory controller, even when the factory controller block is mined.
 
-.A just-placed factory controller
+.A just-placed factory gauge
 image::https://github.com/user-attachments/assets/d0224894-be60-474f-8643-d86ee96136b5[,70,67]
 
 Holding shift and clicking on a component removes it from the controller, the item is returned to your inventory.
