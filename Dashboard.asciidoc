@@ -82,7 +82,7 @@ s| Toggle gauge labels
 | Alt
 
 s| Change connection shape
-| R on component or wire
+| R on component or connection
 
 s| Change component mode
 | F on component
