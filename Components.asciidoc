@@ -17,6 +17,6 @@ Some items can be placed inside of a factory controller. Once placed, they are r
 | Create
 
 | image:https://github.com/user-attachments/assets/c42c434e-0a71-44d7-b4c7-7ab20d36b1fc[width=32,height=32]
-| link:Elctron-Tube[Electron Tube]
+| link:Electron-Tube[Electron Tube]
 | Create
 |===
