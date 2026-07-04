@@ -3,7 +3,7 @@ Factory gauges are used for automating logistic requests and production, for the
 .A new factory gauge placed in a factory controller
 image::https://github.com/user-attachments/assets/d0224894-be60-474f-8643-d86ee96136b5[,70,67]
 
-== Place and Set Item
+== Place and Monitor Item
 
 Factory gauges need to be tuned to a logistics network before being placed in a factory controller. To do so, either interact with a stock link in the game world with the gauge in hand, or use the link:Dashboard#network-selector[network selector] in dashboard UI to tune to a network that is already tuned to by another gauge in the factory controller.
 
@@ -26,8 +26,9 @@ Clicking on a factory gauge with an item set opens its recipe settings screen.
 .Recipe settings screen for a gauge monitoring oak logs
 image::https://github.com/user-attachments/assets/441d3af5-9202-4ca4-9e00-69215d3e58a4[,384,367]
 
+== Mechanical Crafting
 
-== Crafting Mode
+== On-Demand Production
 
 == Fluid Transport
 
