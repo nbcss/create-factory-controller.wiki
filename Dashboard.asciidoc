@@ -1,5 +1,6 @@
 The dashboard UI shows up when you interact with a factory controller block. This displays a virtual 2D board to place link:Factory-Gauge[factory gauges] (and link:Components[other components]) on.
 
+.Dashboard UI
 image::https://github.com/user-attachments/assets/a371e715-1d7d-4183-9bcf-dad40a6f5d08[width=430,height=438]
 
 .Basic interactions
@@ -49,13 +50,22 @@ Scroll with the mouse wheel to zoom in/out.
 [#components]
 == Working with Components
 
+.Holding a tuned factory gauge to an empty location
+image::https://github.com/user-attachments/assets/20d59fae-0f8b-4bce-9373-08ef63d4397a[width=76,height=77]
+
 To place a component, grab a corresponding item from the inventory, and click on an empty spot on the board. The link:Components[] page lists all items that may be placed. Notably, factory gauges need to link:#network-selector[tuned to a network] before placing. Placed items will be stored inside the factory controller, even when the factory controller block is mined.
+
+.A just-placed factory controller
+image::https://github.com/user-attachments/assets/d0224894-be60-474f-8643-d86ee96136b5[width=70,height=67]
 
 Holding shift and clicking on a component removes it from the controller, the item is returned to your inventory.
 
-Both left- and right-clicking a components opens its configuration screen. To move a component, open its screen and click the "move" button, then click on a new location for the component.
+Both left- and right-clicking a components opens its configuration screen. To move a component, open its screen and click the image:https://github.com/user-attachments/assets/3098fed7-ed58-44ea-ab4e-171fa0c579a3[,18,18] "relocate" button, then click on a new location for the component.
 
-Multiple components may be selected. Hold Ctrl and drag with left mouse button to select all components within a rectangular area. Selected components are indicated with a yellow outline. To add and remove individual components from the selection, hold Ctrl and left-click them.
+Multiple components may be selected. Hold Ctrl and drag with left mouse button to select all components within a rectangular area. Selected components are indicated with a green outline. To add and remove individual components from the selection, hold Ctrl and left-click them.
+
+.Rectangle-selecting multiple components
+image::https://github.com/user-attachments/assets/37e63e45-0d2a-4317-9bfa-0610d51a99eb[width=340,height=188]
 
 When components are selected, drag on any of them to move all selected components. Likewise, shift-clicking on any of them removes all selected components from the board.
 
@@ -64,7 +74,7 @@ When components are selected, drag on any of them to move all selected component
 
 Components may be connected to one another, refer to a specific component's documentation for its functionalities facilitated by connections.
 
-To connect component A to B, click on B to open its UI, and click on the "add connection" button, then click A. Some components may only act as the source or sink of a connection, in which case a valid direction is automatically chosen.
+To connect component A to B, click on B to open its UI, and click on the image:https://github.com/user-attachments/assets/67897b9a-fbba-4289-9596-c438992862f6[,18,18] "add connection" button, then click A. Some components may only act as the source or sink of a connection, in which case a valid direction is automatically chosen.
 
 A component's UI may allow you to remove its connections. They can also be removed using the dashboard by hovering on them and shift-clicking. When multiple connections overlap, hold shift and scroll while hovering a spot with overlapping connections to select one of them.
 
