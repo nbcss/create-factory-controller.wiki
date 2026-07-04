@@ -1,6 +1,31 @@
 Factory gauges are used for automating logistic requests and production, for their conventional usage and foundational concepts of higher logistics, see the in-game ponder. When placed in a factory controller, they operate in recipe mode.
 
-== Basic Usage
+.A new factory gauge placed in a factory controller
+image::https://github.com/user-attachments/assets/d0224894-be60-474f-8643-d86ee96136b5[,70,67]
+
+== Place and Set Item
+
+Factory gauges need to be tuned to a logistics network before being placed in a factory controller. To do so, either interact with a stock link in the game world with the gauge in hand, or use the link:Dashboard#network-selector[network selector] in dashboard UI to tune to a network that is already tuned to by another gauge in the factory controller.
+
+Once placed, the new factory gauge need to be configured with an item to monitor. You may do so by clicking on the unconfigured gauge with the item in cursor, or use the "set item" screen. Either way, you may also drag a ghost item from JEI or EMI to the filter slot.
+
+."Set item" screen
+image::https://github.com/user-attachments/assets/34d38020-542d-46fe-aaad-787fcd216691[,344,174]
+
+If you use the "set item" screen, the item's NBT data can be chosen to be ignored. NBT is respected by default.
+
+Once an item is set, the gauge starts monitoring the number of this item in the tuned logistic network, and displays the count on its label.
+
+.A factory gauge monitoring oak logs, for which there are 64
+image::https://github.com/user-attachments/assets/bfa0d8cf-4999-46bb-a59f-f782d12317df[,67,62]
+
+== Recipe Settings
+
+Clicking on a factory gauge with an item set opens its recipe settings screen.
+
+.Recipe settings screen for a gauge monitoring oak logs
+image::https://github.com/user-attachments/assets/441d3af5-9202-4ca4-9e00-69215d3e58a4[,384,367]
+
 
 == Crafting Mode
 
