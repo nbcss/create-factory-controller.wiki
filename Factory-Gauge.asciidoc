@@ -16,15 +16,22 @@ If you use the "set item" screen, the item's NBT data can be chosen to be ignore
 
 Once an item is set, the gauge starts monitoring the number of this item in the tuned logistic network, and displays the count on its label.
 
-.A factory gauge monitoring oak logs, for which there are 64
-image::https://github.com/user-attachments/assets/bfa0d8cf-4999-46bb-a59f-f782d12317df[,67,62]
+.A factory gauge monitoring raw iron, for which there are 64
+image::https://github.com/user-attachments/assets/50a91257-4fc2-4d04-a23b-cc6495bd6657[,68,62]
 
 == Recipe Settings
 
 Clicking on a factory gauge with an item set opens its recipe settings screen.
 
-.Recipe settings screen for a gauge monitoring oak logs
-image::https://github.com/user-attachments/assets/441d3af5-9202-4ca4-9e00-69215d3e58a4[,384,367]
+.Recipe settings screen for a gauge monitoring iron ingots, configured with raw iron as input
+image::https://github.com/user-attachments/assets/4f02aadd-b06f-42c0-9b93-3e98a66b2521[,384,368]
+
+&#x2776; Output::
+&#x2777; Ingredients::
+  Contains the ingredients required to produce 
+&#x2778; Add connection button::
+&#x277; Relocate component button::
+//
 
 == Mechanical Crafting
 
