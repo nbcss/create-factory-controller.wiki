@@ -1,0 +1,22 @@
+Some items can be placed inside of a factory controller. Once placed, they are referred to as "virtual components". These include:
+
+[cols="3*",%header]
+|===
+| Icon | Name | From Mod
+
+| image:https://github.com/user-attachments/assets/162ef08f-3fff-4411-bfc2-d02bfa492282[width=32,height=32]
+| Factory Gauge
+| Create
+
+| image:https://github.com/user-attachments/assets/a18c9c33-bf7b-42a3-a712-27ed348f81e8[width=32,height=32]
+| Fluid Gauge
+| Create: Repackaged
+
+| image:https://github.com/user-attachments/assets/c28ec460-911e-4a0b-8248-70f075cbc767[width=32,height=32]
+| Redstone Link
+| Create
+
+| image:https://github.com/user-attachments/assets/c42c434e-0a71-44d7-b4c7-7ab20d36b1fc[width=32,height=32]
+| Electron Tube
+| Create
+|===
