@@ -24,7 +24,7 @@ image::https://github.com/user-attachments/assets/7e494d4a-8b17-4bf0-ba72-81bdbb
 Clicking on a factory gauge with an item set opens its recipe settings screen.
 
 .Recipe settings screen for a gauge monitoring iron ingots
-image::https://github.com/user-attachments/assets/4f02aadd-b06f-42c0-9b93-3e98a66b2521[,384,368]
+image::https://github.com/user-attachments/assets/2c71289b-d541-4fb3-b363-f9e39799550f[,384,367]
 
 &#x2776; Output::
   The type and number of items this gauge is set to link:#basic-production[produce].
@@ -54,7 +54,7 @@ image::https://github.com/user-attachments/assets/4f02aadd-b06f-42c0-9b93-3e98a6
 [#basic-production]
 == Basic Production
 
-Beyond monitoring storage, the most basic usage of a factory gauge is to reperesent a means to produce an item. For example, suppose 
+Beyond monitoring storage, the most basic usage of a factory gauge is to reperesent a means to produce an item. For example, 1 raw iron can be smelted into 1 iron ingot.
 
 [#crafting]
 == Mechanical Crafting
