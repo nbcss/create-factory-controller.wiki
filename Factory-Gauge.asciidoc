@@ -16,29 +16,57 @@ If you use the "set item" screen, the item's NBT data can be chosen to be ignore
 
 Once an item is set, the gauge starts monitoring the number of this item in the tuned logistic network, and displays the count on its label.
 
-.A factory gauge monitoring raw iron, for which there are 64
-image::https://github.com/user-attachments/assets/50a91257-4fc2-4d04-a23b-cc6495bd6657[,68,62]
+.A factory gauge monitoring iron ingots, for which there are 6
+image::https://github.com/user-attachments/assets/7e494d4a-8b17-4bf0-ba72-81bdbbfa2cd9[,68,68]
 
-== Recipe Settings
+== Recipe Settings Screen
 
 Clicking on a factory gauge with an item set opens its recipe settings screen.
 
-.Recipe settings screen for a gauge monitoring iron ingots, configured with raw iron as input
+.Recipe settings screen for a gauge monitoring iron ingots
 image::https://github.com/user-attachments/assets/4f02aadd-b06f-42c0-9b93-3e98a66b2521[,384,368]
 
 &#x2776; Output::
+  The type and number of items this gauge is set to link:#basic-production[produce].
 &#x2777; Ingredients::
-  Contains the ingredients required to produce 
+  The types and numbers of ingredients required to produce the output.
 &#x2778; Add connection button::
-&#x277; Relocate component button::
-//
+  Click to add a connection to other factory gauges or link:#redstone[other components].
+&#x2779; Relocate button::
+  Click to move the location of this gauge on the virtual board.
+&#x277A; Destination address::
+  The address the ingredients will be packaged and sent to.
+&#x277B; Storage amount::
+  The number of the monitored item stored in the logistic network.
+&#x277C; Target amount::
+  The amount of items in storage this factory gauge is targeted to reach.
+&#x277D; Item measure::
+  Unit of measurement of the target amount: Items/Stacks
+&#x277E; Mode of operation::
+  How the target amount is set or determined. link:#on-demand[More Info]
+&#x277F;&#x24EB;&#x24EC; Promises::
+  Requests made by factory gauges awaiting their outputs, and options for limiting them. link:#promise[More Info]
+&#x24ED; Reset button::
+  Click to clear all configurations of this gauge, including the set item.
+&#x24EE; Confirm button::
+  Click to confirm the configurations, and close this screen.
 
+[#basic-production]
+== Basic Production
+
+Beyond monitoring storage, the most basic usage of a factory gauge is to reperesent a means to produce an item. For example, suppose 
+
+[#crafting]
 == Mechanical Crafting
 
+[#on-demand]
 == On-Demand Production
 
+[#fluid]
 == Fluid Transport
 
+[#promise]
 == Promise Limits
 
+[#redstone]
 == Redstone
