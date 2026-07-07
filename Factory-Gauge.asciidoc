@@ -1,8 +1,11 @@
+:xrefstyle: short
+
 Factory gauges are used for automating logistic requests and production, for their conventional usage and foundational concepts of higher logistics, see the in-game ponder. When placed in a factory controller, they operate in recipe mode.
 
 .A new factory gauge placed in a factory controller
 image::https://github.com/user-attachments/assets/d0224894-be60-474f-8643-d86ee96136b5[,70,67]
 
+[#place-set-item]
 == Place and Monitor Item
 
 Factory gauges need to be tuned to a logistics network before being placed in a factory controller. To do so, either interact with a stock link in the game world with the gauge in hand, or use the link:Dashboard#network-selector[network selector] in dashboard UI to tune to a network that is already tuned to by another gauge in the factory controller.
@@ -19,15 +22,17 @@ Once an item is set, the gauge starts monitoring the number of this item in the 
 .A factory gauge monitoring iron ingots, for which there are 6
 image::https://github.com/user-attachments/assets/7e494d4a-8b17-4bf0-ba72-81bdbbfa2cd9[,68,68]
 
+[#recipe-settings]
 == Recipe Settings Screen
 
 Clicking on a factory gauge with an item set opens its recipe settings screen.
 
+[#figure-recipe-settings]
 .Recipe settings screen for a gauge monitoring iron ingots
 image::https://github.com/user-attachments/assets/2c71289b-d541-4fb3-b363-f9e39799550f[,384,367]
 
 &#x2776; Output::
-  The type and number of items this gauge is set to link:#basic-production[produce].
+  The type and number of items this gauge is set to produce. See <<basic-production>>.
 &#x2777; Ingredients::
   The types and numbers of ingredients required to produce the output.
 &#x2778; Add connection button::
@@ -43,9 +48,9 @@ image::https://github.com/user-attachments/assets/2c71289b-d541-4fb3-b363-f9e397
 &#x277D; Item measure::
   Unit of measurement of the target amount: Items/Stacks
 &#x277E; Mode of operation::
-  How the target amount is set or determined. link:#on-demand[More Info]
+  How the target amount is set or determined. See <<on-demand>>.
 &#x277F;&#x24EB;&#x24EC; Promises::
-  Requests made by factory gauges awaiting their outputs, and options for limiting them. link:#promise[More Info]
+  Requests made by factory gauges awaiting their outputs, and options for limiting them. See <<promise>>.
 &#x24ED; Reset button::
   Click to clear all configurations of this gauge, including the set item.
 &#x24EE; Confirm button::
@@ -54,7 +59,28 @@ image::https://github.com/user-attachments/assets/2c71289b-d541-4fb3-b363-f9e397
 [#basic-production]
 == Basic Production
 
-Beyond monitoring storage, the most basic usage of a factory gauge is to reperesent a means to produce an item. For example, 1 raw iron can be smelted into 1 iron ingot.
+Beyond monitoring storage, the most basic usage of a factory gauge is to reperesent a recipe to produce an item, for example, smelting 1 raw iron into 1 iron ingot. The type of the output is simply the monitored item. To define the ingredient(s), connect this gauge with other factory gauges set to monitor those ingredients.
+
+This connection can be made by clicking "add connection" (<<figure-recipe-settings>> &#x2778;), and then the gauge responsible for the ingredient. Such connections are shown as item icons in the ingredient list (<<figure-iron-smelting-recipe>> &#x2777;), and can be removed by clicking on them.
+
+.A gauge monitoring raw iron is connected to a gauge set to produce iron ingots
+image::https://github.com/user-attachments/assets/ac60f35b-4adb-403f-8c4a-7cc402497822[,200,68]
+
+[#figure-iron-smelting-recipe]
+.Recipe settings of a gauge smelting 1 raw iron to 1 iron ingot
+image::https://github.com/user-attachments/assets/e9e4ac89-7504-44c0-b1b1-f1b08df15e14[,385,367]
+
+In its default mode (&#x277E;), a factory gauge monitors the amount of its item in the logistic network storage it is tuned to (&#x277B;). When this amount is below the set target (&#x277C;&#x277D;), it requests a set of ingredients to be sent to the destination address (&#x277A;), expecting the output (&#x2776;) to later arrive in storage (&#x277B;).
+
+Both the number of each ingredient and output can be adjusted by scrolling on them, allowing an arbitrary of number of output to be produced from arbitrary numbers of ingredients. Scrolling on an ingredient allows you to configure more than 1 stack of the same item. However, there cannot be more than 9 stacks of ingredients in total, the output is also limited to 9 stacks.
+
+.Smelting raw iron to ingots in 32-item batches
+image::https://github.com/user-attachments/assets/8e2719e4-4d89-4bec-89fa-fcb328b7ee41[,256,154]
+
+.Compacting 270 iron nuggets to 30 ingots
+image::https://github.com/user-attachments/assets/2564a1c5-3144-435f-9bab-356c4aecda63[,256,154]
+
+When a factory gauge A is used as an ingredient to another gauge B, most of the configurations of A are irrelavant to B, except the item A is set to monitor and the network A is tuned to. This means A can be producing its item by any means, or merely monitors it, all are accepted by B identically.
 
 [#crafting]
 == Mechanical Crafting
