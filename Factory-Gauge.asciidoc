@@ -136,7 +136,28 @@ For example, to produce barrels, one may use 6 oak planks and 2 oak slabs. 6 sla
 
 === Ordering from Stock Keeper
 
-Another mode of the factory gauge, "follow demand and order", additionally allows the item produceable by a gauge to be manually ordered from a stock keeper.
+Another mode of the factory gauge, "follow demand and order", additionally allows the item produceable by a gauge to be manually ordered from a stock keeper tuned to the same network. In stock keeper UI, each gauge in this mode appears as a production task, signified by a blueprint background.
+
+.A production task of oak planks
+image::https://github.com/user-attachments/assets/f9821a70-4f0c-434c-a54a-e2accd5cc6bb[,308,111]
+
+Sending an order containing production tasks creates a production order, causing the corresponding gauges to add the number of items in the order to their demands. When the produced items arrive in the logistic network, they are sent out again to the address specified on the order.
+
+Pending production orders can be viewed in the "production orders" tab in the stock keeper UI. They are automatically removed when all ordered items arrive in the logistic network, or stuck if they never arrive.
+
+.Production orders UI
+image::https://github.com/user-attachments/assets/0e0a9888-13b7-432b-b99f-c45e8945be95[,474,186]
+
+&#x2776; Production orders tab::
+  Click to switch to this tab.
+&#x2777; Destination address::
+  The address the items are sent to after they arrive in storage.
+&#x2778; Elapsed time::
+  Time elapsed since the order was created.
+&#x2779; Cancel button::
+  Click to cancel the order.
+&#x277A; Ordered items::
+  Type, amount, and status of the ordered items.
 
 [#fluid]
 == Fluid Transport
