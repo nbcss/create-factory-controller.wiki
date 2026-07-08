@@ -202,7 +202,7 @@ When you have a compatible fluid transportation mod installed, factory gauges pl
 
 When using Create: Repackaged, place fluid gauges provided by this mod to monitor and produce fluids. The other mods add such ability to regular factory gauges.
 
-When using a fluid as an ingredient or output, scrolling on the ingredient or output UI adjusts the amount by 1 B. Hold shift while scrolling to adjust by 10 mB, hold ctrl while scrolling to adjust by 1 mB. Output is limited to 10 B per batch.
+When using a fluid as an ingredient or output, scrolling on the ingredient or output UI adjusts the amount by 1 B. Hold shift while scrolling to adjust by 10 mB, hold ctrl while scrolling to adjust by 1 mB. Output is limited to 10 B per batch.
 
 [#promise]
 == Promise Limits
