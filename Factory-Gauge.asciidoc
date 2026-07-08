@@ -114,6 +114,8 @@ image::https://github.com/user-attachments/assets/32ced541-9fcc-4d02-b971-18ba0e
 
 The maximum number of output using mechanical crafting is 64.
 
+Using a repackager is mandatory when batch crafting is used. When a repackager receives a package containing ingredients for multiple crafts, it is repackaged into multiple smaller packages containing ingredients for 1 craft each, which may be then unpacked onto mechanical crafters.
+
 Batch crafting may not be used, if any of the ingredients comes from a factory gauge that ignores the NBT data of its monitored item.
 
 [#on-demand]
