@@ -180,6 +180,30 @@ image::https://github.com/user-attachments/assets/0e0a9888-13b7-432b-b99f-c45e89
 [#fluid]
 == Fluid Transport
 
+When you have a compatible fluid transportation mod installed, factory gauges placed in factory controllers may utilize that mod's ability to transport fluids, and use fluids as ingredients or outputs.
+
+.Compatibility of fluid transportation mods
+[%header%autowidth,cols="2*"]
+|===
+| Mod | Compatibility
+
+| Create: FluidLogistic
+| Yes
+
+| Create: Fluid
+| Yes, but may drop support in the future
+
+| Create: Repackaged
+| Yes
+
+| Create Factory Logistics
+| No, will crash the game
+|===
+
+When using Create: Repackaged, place fluid gauges provided by this mod to monitor and produce fluids. The other mods add such ability to regular factory gauges.
+
+When using a fluid as an ingredient or output, scrolling on the ingredient or output UI adjusts the amount by 1 B. Hold shift while scrolling to adjust by 10 mB, hold ctrl while scrolling to adjust by 1 mB. Output is limited to 10 B per batch.
+
 [#promise]
 == Promise Limits
 
