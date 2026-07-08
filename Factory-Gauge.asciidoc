@@ -159,6 +159,24 @@ image::https://github.com/user-attachments/assets/0e0a9888-13b7-432b-b99f-c45e89
 &#x277A; Ordered items::
   Type, amount, and status of the ordered items.
 
+.Statuses of ordered items
+[%header%autowidth,cols="3*"]
+|===
+| Icon | Name | Description
+
+| | Waiting for ingredients
+| The responsible gauge does not have sufficient ingredients to produce the item, or they otherwise have not been sent.
+
+| ⏶ | Processing
+| The responsible gauge has sent the ingredients to produce this item, but it has not arrived in storage.
+
+| ✓ | Sent
+| The produced item has arrived in storage, and dispatched to the destination address.
+
+| 🗙 | Invalid gauge
+| The responsible gauge has been destroyed or swicthed a mode other than "follow demand and order".
+|===
+
 [#fluid]
 == Fluid Transport
 
