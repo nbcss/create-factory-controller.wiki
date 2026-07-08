@@ -15,7 +15,7 @@ Once placed, the new factory gauge need to be configured with an item to monitor
 ."Set item" screen
 image::https://github.com/user-attachments/assets/34d38020-542d-46fe-aaad-787fcd216691[,344,174]
 
-If you use the "set item" screen, the item's NBT data can be chosen to be ignored. NBT is respected by default.
+If you use the "set item" screen, the item's NBT data can be chosen to be respected or ignored. NBT is respected by default.
 
 Once an item is set, the gauge starts monitoring the number of this item in the tuned logistic network, and displays the count on its label.
 
@@ -80,16 +80,41 @@ Both the number of each ingredient and output can be adjusted by scrolling on th
 | Smelting raw iron to ingots in 32-item batches
 | image:https://github.com/user-attachments/assets/234b39a4-bc1a-4c4b-9111-914539ba284c[,252,153]
 
-
 | Mixing concrete powder in 256-item batches
 | image:https://github.com/user-attachments/assets/a68c2025-37de-470a-a064-55fe541f3584[,252,153]
 |===
-
 
 When a factory gauge A is used as an ingredient to another gauge B, most of the configurations of A are irrelavant to B, except the item A is set to monitor and the network A is tuned to. This means A can be producing its item by any means, or merely monitors it, all accepted by B identically.
 
 [#crafting]
 == Mechanical Crafting
+
+When the ingredients and output matches a mechanical crafting recipe, a "use mechanical crafting" button (<<figure-crafting-1>> &#x2776;) is revealed. With this option toggled on, when packages created by this gauge are unpacked onto mechanical crafters, the ingredients are automatically arranged into the crafting pattern (&#x2777;).
+
+[#figure-crafting-1]
+.Crafting 1 iron sword
+image::https://github.com/user-attachments/assets/4c0afaf4-1f07-4e6e-9763-becd999f7531[,311,156]
+
+The crafting recipe may be at most 10×10 in size. When it is larger than 3×3, &#x2777; no longer previews the pattern.
+
+.Crafting crushing wheels
+image::https://github.com/user-attachments/assets/78be962a-78d4-4612-ac6f-31e72fcccf77[,311,156]
+
+The mechanical crafters must be connected by a wrench, and arranged in a square grid of a size between 3×3 and 10×10. Smaller recipes may be sent to larger mechanical crafter arrangements, hold Ctrl and scroll on the ingredients to adjust the crafting grid size to match the crafter arrangement they will be sent to.
+
+It is recommended to use a repackager before unpacking onto mechanical crafters, see the in-game ponder on repackagers.
+
+=== Batch Crafting
+
+A factory gauge may be configured to send ingredients enough to craft multiple output items at once. When mechanical crafting is turned on, scroll on the output slot (<<figure-crafting-batch>> &#x2776;) to adjust how many items to craft each batch. The number of ingredients (&#x2777;) are matched automatically and cannot be adjusted individually.
+
+[#figure-crafting-batch]
+.Crafting iron swords in 64-item batches
+image::https://github.com/user-attachments/assets/32ced541-9fcc-4d02-b971-18ba0ee11733[,311,156]
+
+The maximum number of output using mechanical crafting is 64.
+
+Batch crafting may not be used, if any of the ingredients comes from a factory gauge that ignores the NBT data of its monitored item.
 
 [#on-demand]
 == On-Demand Production
