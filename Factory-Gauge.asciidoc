@@ -74,13 +74,19 @@ In its default mode (&#x277E;), a factory gauge monitors the amount of its item 
 
 Both the number of each ingredient and output can be adjusted by scrolling on them, allowing an arbitrary of number of output to be produced from arbitrary numbers of ingredients. Scrolling on an ingredient allows you to configure more than 1 stack of the same item. However, there cannot be more than 9 stacks of ingredients in total, the output is also limited to 9 stacks.
 
-.Smelting raw iron to ingots in 32-item batches
-image::https://github.com/user-attachments/assets/8e2719e4-4d89-4bec-89fa-fcb328b7ee41[,256,154]
+.Examples
+[cols="2*"]
+|===
+| Smelting raw iron to ingots in 32-item batches
+| image:https://github.com/user-attachments/assets/234b39a4-bc1a-4c4b-9111-914539ba284c[,252,153]
 
-.Compacting 270 iron nuggets to 30 ingots
-image::https://github.com/user-attachments/assets/2564a1c5-3144-435f-9bab-356c4aecda63[,256,154]
 
-When a factory gauge A is used as an ingredient to another gauge B, most of the configurations of A are irrelavant to B, except the item A is set to monitor and the network A is tuned to. This means A can be producing its item by any means, or merely monitors it, all are accepted by B identically.
+| Mixing concrete powder in 256-item batches
+| image:https://github.com/user-attachments/assets/a68c2025-37de-470a-a064-55fe541f3584[,252,153]
+|===
+
+
+When a factory gauge A is used as an ingredient to another gauge B, most of the configurations of A are irrelavant to B, except the item A is set to monitor and the network A is tuned to. This means A can be producing its item by any means, or merely monitors it, all accepted by B identically.
 
 [#crafting]
 == Mechanical Crafting
