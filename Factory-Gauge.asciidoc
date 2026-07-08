@@ -121,6 +121,23 @@ Batch crafting may not be used, if any of the ingredients comes from a factory g
 [#on-demand]
 == On-Demand Production
 
+By default, a factory gauge operates in "maintain stock" mode, which activates (requests ingredients to be sent to the destination) when the monitored item in storage is below the configured target amount. By clicking <<figure-follow-demand>> &#x2776;, you may switch it to "follow demand" mode, which instead activates the gauge when there is downstream denand, that is, when another gauge uses this gauge as an ingredient, and that gauge would like to request this ingredient.
+
+[#figure-follow-demand]
+.A gauge producing oak planks in "follow demand" mode
+image::https://github.com/user-attachments/assets/6e33ee1c-a4fb-4dd7-9774-e28fbe332f3d[,297,46]
+
+In this mode, the target amount (&#x2777;) cannot be modified manually. It is automatically set according to downstream demand. Specifically, it is the total quantity requested by all currently active factory gauges that use this gauge as an ingredient.
+
+.An example setup to produce barrels from oak logs
+image::https://github.com/user-attachments/assets/2096ccdf-1bfc-4af1-8bde-006cea4d6d08[,329,198]
+
+For example, to produce barrels, one may use 6 oak planks and 2 oak slabs. 6 slabs may be crafted from 3 planks, and 4 planks may be crafted from 1 log. The planks and slabs can be produced with gauges in "follow demand" mode. The gauge for slabs receives a demand of 2. The gauge for planks receives a demand of 9: 6 from barrels, 3 from slabs. First, 3 logs are crafted into 12 planks, then 3 of which are crafted into 6 slabs. After crafting 1 barrel, 3 planks and 4 slabs are left over.
+
+=== Ordering from Stock Keeper
+
+Another mode of the factory gauge, "follow demand and order", additionally allows the item produceable by a gauge to be manually ordered from a stock keeper. 
+
 [#fluid]
 == Fluid Transport
 
