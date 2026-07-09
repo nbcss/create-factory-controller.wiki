@@ -8,12 +8,12 @@ s| Send
 s| Receive
 
 s| Unpowered
-| image:https://github.com/user-attachments/assets/e17e5dbd-4368-4d9f-a63c-dec81c337bdd[,32,32]
-| image:https://github.com/user-attachments/assets/8a5d67e9-2594-467e-bc7e-296f4acaa73d[,32,32]
+| image:https://github.com/user-attachments/assets/6de2ef0e-866f-42d8-b607-cd4b8749aeec[,64,64]
+| image:https://github.com/user-attachments/assets/869ed369-41f7-40d1-afda-2724e27a951e[,64,64]
 
 s| Powered
-| image:https://github.com/user-attachments/assets/33face6c-5359-455c-9409-aa00f7563cd0[,32,32]
-| image:https://github.com/user-attachments/assets/e8493e8d-91bc-4ef6-b734-3460408c23a7[,32,32]
+| image:https://github.com/user-attachments/assets/f656cdfb-6de1-4f6e-8bb8-0f55ccdfc2c5[,64,64]
+| image:https://github.com/user-attachments/assets/8d7de0cf-88a8-4652-bd5f-5c7be793d67d[,64,64]
 |===
 
 == Operating Principle
@@ -45,6 +45,6 @@ image::https://github.com/user-attachments/assets/29091d26-68e6-492f-abc2-3efda3
 &#x2779; Add connection button::
   Click to connect to other components via redstone. Directions of connections are decided automatically. Send-mode links may only have incoming connections, receive-mode links may only have outgoing connections.
 &#x277A; Mode switch::
-  Click to switch between send and receive mode.
+  Click to switch between send image:https://github.com/user-attachments/assets/015a4e29-4ce9-4818-9c24-e33d24caac3a[,18,18] and receive image:https://github.com/user-attachments/assets/d4f9ee5c-c0f7-4859-85c0-2cc3173f5e1d[,18,18] mode.
 &#x277B; Confirm button::
   Click to confirm settings and close the screen.
