@@ -12,6 +12,7 @@ Factory gauges need to be tuned to a logistics network before being placed in a 
 
 Once placed, the new factory gauge need to be configured with an item to monitor. You may do so by clicking on the unconfigured gauge with the item in cursor, or use the "set item" screen. Either way, you may also drag a ghost item from JEI or EMI to the filter slot.
 
+[#figure-set-item]
 ."Set item" screen
 image::https://github.com/user-attachments/assets/34d38020-542d-46fe-aaad-787fcd216691[,344,174]
 
@@ -200,7 +201,11 @@ When you have a compatible fluid transportation mod installed, factory gauges pl
 | No, will crash the game
 |===
 
-When using Create: Repackaged, place fluid gauges provided by this mod to monitor and produce fluids. The other mods add such ability to regular factory gauges.
+When using Create: Repackaged, place fluid gauges provided by this mod to monitor and produce fluids. Fluids may be set in the <<figure-set-item,"set-item" screem>> by clicking the filter slot while holding a bucket of fluid, or drag a fluid entry from JEI.
+
+When using the other mods, regular factory gauges gain the ability to monitor and produce fluids. Fluids may be set in the <<figure-set-item,"set-item" screem>> by right-clicking the filter slot while holding a bucket of fluid, or drag a fluid entry from JEI.
+
+Fluids do not contain NBT data, therefore when monitoring a fluid, the option to ignore NBT data disappears.
 
 When using a fluid as an ingredient or output, scrolling on the ingredient or output UI adjusts the amount by 1 B. Hold shift while scrolling to adjust by 10 mB, hold ctrl while scrolling to adjust by 1 mB. Output is limited to 10 B per batch.
 
