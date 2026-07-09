@@ -96,7 +96,7 @@ When the ingredients and output matches a mechanical crafting recipe, a "use mec
 .Crafting 1 iron sword
 image::https://github.com/user-attachments/assets/4c0afaf4-1f07-4e6e-9763-becd999f7531[,311,156]
 
-The crafting recipe may be at most 10×10 in size. When it is larger than 3×3, &#x2777; no longer previews the pattern.
+The crafting recipe may be at most 10×10 in size. However, when it is larger than 3×3, &#x2777; no longer previews the pattern, and factory gauges that ignores NBT data may not be used as ingredients.
 
 .Crafting crushing wheels
 image::https://github.com/user-attachments/assets/78be962a-78d4-4612-ac6f-31e72fcccf77[,311,156]
