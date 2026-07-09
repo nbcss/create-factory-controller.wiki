@@ -219,10 +219,14 @@ image::https://github.com/user-attachments/assets/dce1997b-5caf-4fcd-8438-c59418
 
 &#x2776; Promised items::
   Displays the total number of promised items created by all gauges in the same network producing the same item. Click to void all promises.
+
 &#x2777; Expire time::
-  Scroll to set the time interval for a promise to expire after its creation. Can be 1 to 30 minutes. Promises never expire by default.
+  Scroll to set the time interval for a promise to expire after its creation. Can be 1 to 30 minutes. Promises never expire by default. +
+  This option is useful when the ingredients do not reliably produce the expected ouput, such as with recipes with probabilities.
+
 &#x2778; Pending requests::
-  Displays the number of pending requests created by this gauge image:https://github.com/user-attachments/assets/ea83a454-8a8d-45a9-b3b2-211bc8b67379[,18,16], or click to switch to display pending requests sent to the same address image:https://github.com/user-attachments/assets/a90d3e86-5638-4dc1-b5f7-c47eb4faa87f[,18,16]. In either state, scroll to set a limit on the displayed number. When the limit is reached, the gauge pauses sending new requests.
+  Displays the number of pending requests created by this gauge image:https://github.com/user-attachments/assets/ea83a454-8a8d-45a9-b3b2-211bc8b67379[,18,16], or click to switch to display pending requests sent to the same address image:https://github.com/user-attachments/assets/a90d3e86-5638-4dc1-b5f7-c47eb4faa87f[,18,16]. In either state, scroll to set a limit on the displayed number. When the limit is reached, the gauge pauses sending new requests. +
+  Limiting pending requests is useful for preventing excessive packages from overloading transportation lines.
 
 [#redstone]
 == Redstone
