@@ -23,3 +23,22 @@ NAND::
 
 == Configuration
 
+Clicking on the placed logical tube opens its settings screen.
+
+.Logical tube settings
+image::https://github.com/user-attachments/assets/f1caf04e-7293-44e4-8bc9-13b2d8cb59c3[,386,205]
+
+&#x2776; Inputs::
+  Displays the components connected as inputs to this tube. Click a component to switch it to an output, shift-click to disconnect.
+&#x2777; Operator::
+  Displays the currently selected operator.
+&#x2778; Outputs::
+  Displays the components connected as outputs to this tube. Click a component to switch it to an input, shift-click to disconnect.
+&#x2779; Relocate button::
+  Click to move the location of this logical tube on the virtual board.
+&#x277A; Add connection button::
+  Click to connect to other components via redstone.
+&#x277B; Mode switch::
+  Click to switch between OR, AND, NOR, NAND modes.
+&#x277C; Confirm button::
+  Click to confirm settings and close this screen.
