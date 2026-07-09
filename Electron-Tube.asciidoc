@@ -1,0 +1,25 @@
+Electron tubes may be placed inside factory controllers, in which they function as boolean logic operators for redstone connections. When placed, they are referred to as "logical tubes".
+
+.Logical tubes in each of the 4 modes, powered on and off
+image::https://github.com/user-attachments/assets/ffd900fe-82c8-4362-9330-dcd0106f41fb[,256,64]
+
+.A logical OR operator taking inputs from link:Factory-Gauge[factory gauges] and outputs to a link:Redstone-Link[redstone link]
+image::https://github.com/user-attachments/assets/2f72841a-34f9-4b01-a2e7-e30a7415893c[,294,209]
+
+== Logical Operators
+
+Each logical tube may be connected with 0 or more redstone inputs, and outputs a redstone signal according the rules of a logical operator, determined by its mode.
+
+The available modes are:
+
+OR::
+  Output on when any connected input is on. Otherwise output off. When unconnected, output off.
+AND::
+  Output on when all connected inputs are on. Otherwise output off. When unconnected, output on.
+NOR::
+  Inverse of OR.
+NAND::
+  Inverse of AND.
+
+== Configuration
+
